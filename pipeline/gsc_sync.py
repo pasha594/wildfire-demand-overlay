@@ -13,10 +13,9 @@ themselves. Each fetched (search type, day) is replaced wholesale — rows are
 deleted and re-inserted in one transaction — so Google's revisions, including
 rows that disappear, are picked up exactly.
 
-Auth: Application Default Credentials from `gcloud auth application-default
-login` (webmasters.readonly). The quota project is set here in code, so the
-script does not depend on the ADC file's quota_project_id. No credentials are
-stored by this script.
+Auth: a service account key file kept outside this folder and the public repo
+(KEY_PATH; webmasters.readonly). The account must be a user on the Search
+Console property. Nobody has to sign in, and no credentials are stored here.
 
 Two request shapes per day, because Google drops privacy-filtered queries
 whenever the query dimension is requested:
@@ -24,7 +23,7 @@ whenever the query dimension is requested:
     query_daily  dims date+query+page  -> query detail (city slices, top queries)
 Discover and Google News cannot be grouped by query, so they only get page_daily.
 
-Exit codes: 0 ok, 1 API/data failure, 2 credentials need re-login.
+Exit codes: 0 ok, 1 API/data failure, 2 service account key missing or rejected.
 """
 import argparse, collections, concurrent.futures, datetime, json, logging, os, re, sqlite3, sys, time, urllib.parse
 
@@ -35,7 +34,7 @@ EXPORT_PATH = os.path.join(BASE, "gsc_daily.json")
 PROPERTY = "https://fires.cornea.is/"   # URL-prefix property: continuous history (the sc-domain:cornea.is
                                         # domain property has multi-month gaps)
 SITE_HOST = "fires.cornea.is"
-QUOTA_PROJECT = "gen-lang-client-0984582838"
+KEY_PATH = os.path.expanduser("~/.config/wildfire/gsc-key.json")   # service account key; never commit it
 SCOPES = ["https://www.googleapis.com/auth/webmasters.readonly"]
 SEARCH_TYPES = ["web", "image", "video", "news", "discover", "googleNews"]
 NO_QUERY_TYPES = {"discover", "googleNews"}
@@ -56,17 +55,17 @@ log = logging.getLogger("gsc_sync")
 
 # ---------------------------------------------------------------- API
 def session():
-    import google.auth
-    from google.auth.exceptions import RefreshError, DefaultCredentialsError
+    from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import AuthorizedSession
+    from google.oauth2 import service_account
     try:
-        creds, _ = google.auth.default(scopes=SCOPES, quota_project_id=QUOTA_PROJECT)
+        creds = service_account.Credentials.from_service_account_file(KEY_PATH, scopes=SCOPES)
         s = AuthorizedSession(creds)
         r = s.get("https://searchconsole.googleapis.com/webmasters/v3/sites", timeout=60)
-    except (RefreshError, DefaultCredentialsError) as e:
-        log.error("credentials unusable (%s). Re-run: gcloud auth application-default login "
-                  "--scopes=https://www.googleapis.com/auth/webmasters.readonly,"
-                  "https://www.googleapis.com/auth/cloud-platform", e)
+    except (RefreshError, OSError, ValueError) as e:
+        if isinstance(e, ConnectionError) or type(e).__module__.startswith("requests"):
+            raise   # a network failure is not a key problem
+        log.error("service account key unusable (%s): %s", KEY_PATH, e)
         sys.exit(2)
     if r.status_code != 200:
         log.error("sites.list failed: HTTP %s %s", r.status_code, r.text[:300])
@@ -697,7 +696,6 @@ def main():
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
                         datefmt="%Y-%m-%d %H:%M:%S", stream=sys.stdout)
-    logging.getLogger("google.auth._default").setLevel(logging.ERROR)  # "no project ID" is expected with ADC
     con = db()
     if a.export_only:
         export(con)
