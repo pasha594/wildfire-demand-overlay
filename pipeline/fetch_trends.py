@@ -41,7 +41,7 @@ if MODE == "demand":
     KWV = DEMAND_KWV
 YEAR = int(sys.argv[2]) if len(sys.argv) > 2 else 2026
 
-WINDOW_DAYS = 269   # Google returns daily points up to 270 days (tested 2026-12-18); 271+ comes back weekly
+WINDOW_DAYS = 210   # ~7 months is enough history; Google returns daily points up to 270 days (tested 2026-12-18), weekly beyond
 
 _today = datetime.date.today()
 _end = _today.replace(year=YEAR) if _today.year != YEAR else _today

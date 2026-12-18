@@ -18,45 +18,9 @@
     "city": "tucson",
     "lat": 32.22,
     "lon": -110.97
-   },
-   {
-    "key": "yuma-el-centro",
-    "name": "Yuma\u2013El Centro",
-    "geo": "US-AZ-771",
-    "dma": 771,
-    "city": "yuma",
-    "lat": 32.69,
-    "lon": -114.63
    }
   ],
   "california": [
-   {
-    "key": "bakersfield",
-    "name": "Bakersfield",
-    "geo": "US-CA-800",
-    "dma": 800,
-    "city": "bakersfield",
-    "lat": 35.37,
-    "lon": -119.02
-   },
-   {
-    "key": "chico-redding",
-    "name": "Chico\u2013Redding",
-    "geo": "US-CA-868",
-    "dma": 868,
-    "city": "chico",
-    "lat": 39.73,
-    "lon": -121.84
-   },
-   {
-    "key": "eureka",
-    "name": "Eureka",
-    "geo": "US-CA-802",
-    "dma": 802,
-    "city": "eureka",
-    "lat": 40.8,
-    "lon": -124.16
-   },
    {
     "key": "fresno-visalia",
     "name": "Fresno\u2013Visalia",
@@ -137,24 +101,6 @@
     "city": "san jose",
     "lat": 37.34,
     "lon": -121.89
-   },
-   {
-    "key": "santa-barbara-santa-maria-san-luis-obispo",
-    "name": "Santa Barbara\u2013Santa Maria\u2013San Luis Obispo",
-    "geo": "US-CA-855",
-    "dma": 855,
-    "city": "santa maria",
-    "lat": 34.95,
-    "lon": -120.44
-   },
-   {
-    "key": "yuma-el-centro",
-    "name": "Yuma\u2013El Centro",
-    "geo": "US-AZ-771",
-    "dma": 771,
-    "city": "yuma",
-    "lat": 32.69,
-    "lon": -114.63
    }
   ],
   "colorado": [
@@ -213,15 +159,6 @@
     "city": "spokane",
     "lat": 47.66,
     "lon": -117.43
-   },
-   {
-    "key": "twin-falls",
-    "name": "Twin Falls",
-    "geo": "US-ID-760",
-    "dma": 760,
-    "city": "twin falls",
-    "lat": 42.56,
-    "lon": -114.46
    }
   ],
   "minnesota": [
@@ -300,24 +237,6 @@
     "lon": -111.04
    },
    {
-    "key": "glendive",
-    "name": "Glendive",
-    "geo": "US-MT-798",
-    "dma": 798,
-    "city": "glendive",
-    "lat": 47.11,
-    "lon": -104.71
-   },
-   {
-    "key": "great-falls",
-    "name": "Great Falls",
-    "geo": "US-MT-755",
-    "dma": 755,
-    "city": "great falls",
-    "lat": 47.51,
-    "lon": -111.29
-   },
-   {
     "key": "helena",
     "name": "Helena",
     "geo": "US-MT-766",
@@ -325,15 +244,6 @@
     "city": "helena",
     "lat": 46.59,
     "lon": -112.04
-   },
-   {
-    "key": "minot-bismarck-dickinson-williston",
-    "name": "Minot\u2013Bismarck\u2013Dickinson\u2013Williston",
-    "geo": "US-ND-687",
-    "dma": 687,
-    "city": "bismarck",
-    "lat": 46.81,
-    "lon": -100.78
    },
    {
     "key": "missoula",
@@ -374,15 +284,6 @@
     "lon": -96.68
    },
    {
-    "key": "north-platte",
-    "name": "North Platte",
-    "geo": "US-NE-740",
-    "dma": 740,
-    "city": "north platte",
-    "lat": 41.12,
-    "lon": -100.77
-   },
-   {
     "key": "omaha",
     "name": "Omaha",
     "geo": "US-NE-652",
@@ -390,15 +291,6 @@
     "city": "omaha",
     "lat": 41.26,
     "lon": -95.93
-   },
-   {
-    "key": "sioux-city",
-    "name": "Sioux City",
-    "geo": "US-IA-624",
-    "dma": 624,
-    "city": "sioux city",
-    "lat": 42.5,
-    "lon": -96.4
    },
    {
     "key": "sioux-falls-mitchell",
@@ -448,36 +340,9 @@
     "city": "albuquerque",
     "lat": 35.08,
     "lon": -106.65
-   },
-   {
-    "key": "amarillo",
-    "name": "Amarillo",
-    "geo": "US-TX-634",
-    "dma": 634,
-    "city": "amarillo",
-    "lat": 35.19,
-    "lon": -101.85
-   },
-   {
-    "key": "el-paso",
-    "name": "El Paso",
-    "geo": "US-TX-765",
-    "dma": 765,
-    "city": "el paso",
-    "lat": 31.76,
-    "lon": -106.49
    }
   ],
   "oklahoma": [
-   {
-    "key": "amarillo",
-    "name": "Amarillo",
-    "geo": "US-TX-634",
-    "dma": 634,
-    "city": "amarillo",
-    "lat": 35.19,
-    "lon": -101.85
-   },
    {
     "key": "ft-smith-fayetteville-springdale-rogers",
     "name": "Ft. Smith\u2013Fayetteville\u2013Springdale\u2013Rogers",
@@ -513,15 +378,6 @@
     "city": "tulsa",
     "lat": 36.15,
     "lon": -95.99
-   },
-   {
-    "key": "wichita-falls-lawton",
-    "name": "Wichita Falls\u2013Lawton",
-    "geo": "US-TX-627",
-    "dma": 627,
-    "city": "wichita falls",
-    "lat": 33.91,
-    "lon": -98.49
    }
   ],
   "oregon": [
@@ -602,24 +458,6 @@
   ],
   "texas": [
    {
-    "key": "abilene-sweetwater",
-    "name": "Abilene\u2013Sweetwater",
-    "geo": "US-TX-662",
-    "dma": 662,
-    "city": "abilene",
-    "lat": 32.45,
-    "lon": -99.73
-   },
-   {
-    "key": "amarillo",
-    "name": "Amarillo",
-    "geo": "US-TX-634",
-    "dma": 634,
-    "city": "amarillo",
-    "lat": 35.19,
-    "lon": -101.85
-   },
-   {
     "key": "austin",
     "name": "Austin",
     "geo": "US-TX-635",
@@ -627,24 +465,6 @@
     "city": "austin",
     "lat": 30.27,
     "lon": -97.74
-   },
-   {
-    "key": "beaumont-port-arthur",
-    "name": "Beaumont\u2013Port Arthur",
-    "geo": "US-TX-692",
-    "dma": 692,
-    "city": "beaumont",
-    "lat": 30.08,
-    "lon": -94.13
-   },
-   {
-    "key": "corpus-christi",
-    "name": "Corpus Christi",
-    "geo": "US-TX-600",
-    "dma": 600,
-    "city": "corpus christi",
-    "lat": 27.8,
-    "lon": -97.4
    },
    {
     "key": "dallas-ft-worth",
@@ -656,24 +476,6 @@
     "lon": -96.8
    },
    {
-    "key": "el-paso",
-    "name": "El Paso",
-    "geo": "US-TX-765",
-    "dma": 765,
-    "city": "el paso",
-    "lat": 31.76,
-    "lon": -106.49
-   },
-   {
-    "key": "harlingen-weslaco-brownsville-mcallen",
-    "name": "Harlingen\u2013Weslaco\u2013Brownsville\u2013McAllen",
-    "geo": "US-TX-636",
-    "dma": 636,
-    "city": "brownsville",
-    "lat": 25.9,
-    "lon": -97.5
-   },
-   {
     "key": "houston",
     "name": "Houston",
     "geo": "US-TX-618",
@@ -681,33 +483,6 @@
     "city": "houston",
     "lat": 29.76,
     "lon": -95.37
-   },
-   {
-    "key": "laredo",
-    "name": "Laredo",
-    "geo": "US-TX-749",
-    "dma": 749,
-    "city": "laredo",
-    "lat": 27.51,
-    "lon": -99.51
-   },
-   {
-    "key": "lubbock",
-    "name": "Lubbock",
-    "geo": "US-TX-651",
-    "dma": 651,
-    "city": "lubbock",
-    "lat": 33.58,
-    "lon": -101.86
-   },
-   {
-    "key": "odessa-midland",
-    "name": "Odessa\u2013Midland",
-    "geo": "US-TX-633",
-    "dma": 633,
-    "city": "midland",
-    "lat": 32.0,
-    "lon": -102.08
    },
    {
     "key": "san-angelo",
@@ -737,15 +512,6 @@
     "lon": -96.61
    },
    {
-    "key": "shreveport",
-    "name": "Shreveport",
-    "geo": "US-LA-612",
-    "dma": 612,
-    "city": "shreveport",
-    "lat": 32.53,
-    "lon": -93.75
-   },
-   {
     "key": "tyler-longview-lufkin-nacogdoches",
     "name": "Tyler\u2013Longview\u2013Lufkin\u2013Nacogdoches",
     "geo": "US-TX-709",
@@ -755,15 +521,6 @@
     "lon": -95.3
    },
    {
-    "key": "victoria",
-    "name": "Victoria",
-    "geo": "US-TX-626",
-    "dma": 626,
-    "city": "victoria",
-    "lat": 28.81,
-    "lon": -97.0
-   },
-   {
     "key": "waco-temple-bryan",
     "name": "Waco\u2013Temple\u2013Bryan",
     "geo": "US-TX-625",
@@ -771,15 +528,6 @@
     "city": "waco",
     "lat": 31.55,
     "lon": -97.15
-   },
-   {
-    "key": "wichita-falls-lawton",
-    "name": "Wichita Falls\u2013Lawton",
-    "geo": "US-TX-627",
-    "dma": 627,
-    "city": "wichita falls",
-    "lat": 33.91,
-    "lon": -98.49
    }
   ],
   "utah": [
@@ -1014,15 +762,6 @@
     "city": "huntsville",
     "lat": 34.73,
     "lon": -86.59
-   },
-   {
-    "key": "mobile-pensacola-ft-walton-beach",
-    "name": "Mobile\u2013Pensacola\u2013Ft. Walton Beach",
-    "geo": "US-AL-686",
-    "dma": 686,
-    "city": "mobile",
-    "lat": 30.69,
-    "lon": -88.04
    }
   ],
   "alaska": [
@@ -1034,15 +773,6 @@
     "city": "anchorage",
     "lat": 61.22,
     "lon": -149.9
-   },
-   {
-    "key": "fairbanks",
-    "name": "Fairbanks",
-    "geo": "US-AK-745",
-    "dma": 745,
-    "city": "fairbanks",
-    "lat": 64.84,
-    "lon": -147.72
    }
   ],
   "connecticut": [
@@ -1065,15 +795,6 @@
     "city": "philadelphia",
     "lat": 39.95,
     "lon": -75.17
-   },
-   {
-    "key": "salisbury",
-    "name": "Salisbury",
-    "geo": "US-MD-576",
-    "dma": 576,
-    "city": "salisbury",
-    "lat": 38.36,
-    "lon": -75.6
    }
   ],
   "hawaii": [
@@ -1105,15 +826,6 @@
     "city": "st louis",
     "lat": 38.63,
     "lon": -90.2
-   },
-   {
-    "key": "peoria-bloomington",
-    "name": "Peoria\u2013Bloomington",
-    "geo": "US-IL-675",
-    "dma": 675,
-    "city": "peoria",
-    "lat": 40.69,
-    "lon": -89.59
    }
   ],
   "indiana": [
@@ -1125,24 +837,6 @@
     "city": "indianapolis",
     "lat": 39.77,
     "lon": -86.16
-   },
-   {
-    "key": "ft-wayne",
-    "name": "Ft. Wayne",
-    "geo": "US-IN-509",
-    "dma": 509,
-    "city": "fort wayne",
-    "lat": 41.08,
-    "lon": -85.14
-   },
-   {
-    "key": "south-bend-elkhart",
-    "name": "South Bend\u2013Elkhart",
-    "geo": "US-IN-588",
-    "dma": 588,
-    "city": "south bend",
-    "lat": 41.68,
-    "lon": -86.25
    }
   ],
   "iowa": [
@@ -1154,24 +848,6 @@
     "city": "des moines",
     "lat": 41.59,
     "lon": -93.62
-   },
-   {
-    "key": "cedar-rapids-waterloo-iowa-city-dubuque",
-    "name": "Cedar Rapids\u2013Waterloo\u2013Iowa City\u2013Dubuque",
-    "geo": "US-IA-637",
-    "dma": 637,
-    "city": "cedar rapids",
-    "lat": 41.98,
-    "lon": -91.67
-   },
-   {
-    "key": "davenport-rock-island-moline",
-    "name": "Davenport\u2013Rock Island\u2013Moline",
-    "geo": "US-IA-682",
-    "dma": 682,
-    "city": "davenport",
-    "lat": 41.52,
-    "lon": -90.58
    }
   ],
   "kansas": [
@@ -1183,24 +859,6 @@
     "city": "kansas city",
     "lat": 39.1,
     "lon": -94.58
-   },
-   {
-    "key": "wichita-hutchinson",
-    "name": "Wichita\u2013Hutchinson",
-    "geo": "US-KS-678",
-    "dma": 678,
-    "city": "wichita",
-    "lat": 37.69,
-    "lon": -97.34
-   },
-   {
-    "key": "topeka",
-    "name": "Topeka",
-    "geo": "US-KS-605",
-    "dma": 605,
-    "city": "topeka",
-    "lat": 39.05,
-    "lon": -95.68
    }
   ],
   "kentucky": [
@@ -1212,15 +870,6 @@
     "city": "louisville",
     "lat": 38.25,
     "lon": -85.76
-   },
-   {
-    "key": "lexington",
-    "name": "Lexington",
-    "geo": "US-KY-541",
-    "dma": 541,
-    "city": "lexington",
-    "lat": 38.04,
-    "lon": -84.5
    }
   ],
   "louisiana": [
@@ -1241,15 +890,6 @@
     "city": "baton rouge",
     "lat": 30.45,
     "lon": -91.15
-   },
-   {
-    "key": "shreveport",
-    "name": "Shreveport",
-    "geo": "US-LA-612",
-    "dma": 612,
-    "city": "shreveport",
-    "lat": 32.53,
-    "lon": -93.75
    }
   ],
   "maine": [
@@ -1439,15 +1079,6 @@
     "city": "raleigh",
     "lat": 35.78,
     "lon": -78.64
-   },
-   {
-    "key": "greensboro-high-point-winston-salem",
-    "name": "Greensboro\u2013High Point\u2013Winston Salem",
-    "geo": "US-NC-518",
-    "dma": 518,
-    "city": "greensboro",
-    "lat": 36.07,
-    "lon": -79.79
    }
   ],
   "north-dakota": [
@@ -1459,15 +1090,6 @@
     "city": "fargo",
     "lat": 46.88,
     "lon": -96.79
-   },
-   {
-    "key": "minot-bismarck-dickinson-williston",
-    "name": "Minot\u2013Bismarck\u2013Dickinson\u2013Williston",
-    "geo": "US-ND-687",
-    "dma": 687,
-    "city": "bismarck",
-    "lat": 46.81,
-    "lon": -100.78
    }
   ],
   "ohio": [
@@ -1532,15 +1154,6 @@
   ],
   "south-carolina": [
    {
-    "key": "greenville-spartanburg-asheville-anderson",
-    "name": "Greenville\u2013Spartanburg\u2013Asheville\u2013Anderson",
-    "geo": "US-SC-567",
-    "dma": 567,
-    "city": "greenville",
-    "lat": 34.85,
-    "lon": -82.4
-   },
-   {
     "key": "columbia",
     "name": "Columbia",
     "geo": "US-SC-546",
@@ -1568,15 +1181,6 @@
     "city": "nashville",
     "lat": 36.16,
     "lon": -86.78
-   },
-   {
-    "key": "memphis",
-    "name": "Memphis",
-    "geo": "US-TN-640",
-    "dma": 640,
-    "city": "memphis",
-    "lat": 35.15,
-    "lon": -90.05
    },
    {
     "key": "knoxville",
@@ -1639,5 +1243,449 @@
     "lon": -81.63
    }
   ]
+ },
+ "trimmed": {
+  "date": "2026-12-18",
+  "rule": "top 100 markets by our visitors within 50 mi over the last 90 days, plus each state's most populous market if it had none left",
+  "dropped": {
+   "arizona": [
+    {
+     "key": "yuma-el-centro",
+     "name": "Yuma\u2013El Centro",
+     "geo": "US-AZ-771",
+     "dma": 771,
+     "city": "yuma",
+     "lat": 32.69,
+     "lon": -114.63
+    }
+   ],
+   "california": [
+    {
+     "key": "bakersfield",
+     "name": "Bakersfield",
+     "geo": "US-CA-800",
+     "dma": 800,
+     "city": "bakersfield",
+     "lat": 35.37,
+     "lon": -119.02
+    },
+    {
+     "key": "chico-redding",
+     "name": "Chico\u2013Redding",
+     "geo": "US-CA-868",
+     "dma": 868,
+     "city": "chico",
+     "lat": 39.73,
+     "lon": -121.84
+    },
+    {
+     "key": "eureka",
+     "name": "Eureka",
+     "geo": "US-CA-802",
+     "dma": 802,
+     "city": "eureka",
+     "lat": 40.8,
+     "lon": -124.16
+    },
+    {
+     "key": "santa-barbara-santa-maria-san-luis-obispo",
+     "name": "Santa Barbara\u2013Santa Maria\u2013San Luis Obispo",
+     "geo": "US-CA-855",
+     "dma": 855,
+     "city": "santa maria",
+     "lat": 34.95,
+     "lon": -120.44
+    },
+    {
+     "key": "yuma-el-centro",
+     "name": "Yuma\u2013El Centro",
+     "geo": "US-AZ-771",
+     "dma": 771,
+     "city": "yuma",
+     "lat": 32.69,
+     "lon": -114.63
+    }
+   ],
+   "idaho": [
+    {
+     "key": "twin-falls",
+     "name": "Twin Falls",
+     "geo": "US-ID-760",
+     "dma": 760,
+     "city": "twin falls",
+     "lat": 42.56,
+     "lon": -114.46
+    }
+   ],
+   "montana": [
+    {
+     "key": "glendive",
+     "name": "Glendive",
+     "geo": "US-MT-798",
+     "dma": 798,
+     "city": "glendive",
+     "lat": 47.11,
+     "lon": -104.71
+    },
+    {
+     "key": "great-falls",
+     "name": "Great Falls",
+     "geo": "US-MT-755",
+     "dma": 755,
+     "city": "great falls",
+     "lat": 47.51,
+     "lon": -111.29
+    },
+    {
+     "key": "minot-bismarck-dickinson-williston",
+     "name": "Minot\u2013Bismarck\u2013Dickinson\u2013Williston",
+     "geo": "US-ND-687",
+     "dma": 687,
+     "city": "bismarck",
+     "lat": 46.81,
+     "lon": -100.78
+    }
+   ],
+   "nebraska": [
+    {
+     "key": "north-platte",
+     "name": "North Platte",
+     "geo": "US-NE-740",
+     "dma": 740,
+     "city": "north platte",
+     "lat": 41.12,
+     "lon": -100.77
+    },
+    {
+     "key": "sioux-city",
+     "name": "Sioux City",
+     "geo": "US-IA-624",
+     "dma": 624,
+     "city": "sioux city",
+     "lat": 42.5,
+     "lon": -96.4
+    }
+   ],
+   "new-mexico": [
+    {
+     "key": "amarillo",
+     "name": "Amarillo",
+     "geo": "US-TX-634",
+     "dma": 634,
+     "city": "amarillo",
+     "lat": 35.19,
+     "lon": -101.85
+    },
+    {
+     "key": "el-paso",
+     "name": "El Paso",
+     "geo": "US-TX-765",
+     "dma": 765,
+     "city": "el paso",
+     "lat": 31.76,
+     "lon": -106.49
+    }
+   ],
+   "oklahoma": [
+    {
+     "key": "amarillo",
+     "name": "Amarillo",
+     "geo": "US-TX-634",
+     "dma": 634,
+     "city": "amarillo",
+     "lat": 35.19,
+     "lon": -101.85
+    },
+    {
+     "key": "wichita-falls-lawton",
+     "name": "Wichita Falls\u2013Lawton",
+     "geo": "US-TX-627",
+     "dma": 627,
+     "city": "wichita falls",
+     "lat": 33.91,
+     "lon": -98.49
+    }
+   ],
+   "texas": [
+    {
+     "key": "abilene-sweetwater",
+     "name": "Abilene\u2013Sweetwater",
+     "geo": "US-TX-662",
+     "dma": 662,
+     "city": "abilene",
+     "lat": 32.45,
+     "lon": -99.73
+    },
+    {
+     "key": "amarillo",
+     "name": "Amarillo",
+     "geo": "US-TX-634",
+     "dma": 634,
+     "city": "amarillo",
+     "lat": 35.19,
+     "lon": -101.85
+    },
+    {
+     "key": "beaumont-port-arthur",
+     "name": "Beaumont\u2013Port Arthur",
+     "geo": "US-TX-692",
+     "dma": 692,
+     "city": "beaumont",
+     "lat": 30.08,
+     "lon": -94.13
+    },
+    {
+     "key": "corpus-christi",
+     "name": "Corpus Christi",
+     "geo": "US-TX-600",
+     "dma": 600,
+     "city": "corpus christi",
+     "lat": 27.8,
+     "lon": -97.4
+    },
+    {
+     "key": "el-paso",
+     "name": "El Paso",
+     "geo": "US-TX-765",
+     "dma": 765,
+     "city": "el paso",
+     "lat": 31.76,
+     "lon": -106.49
+    },
+    {
+     "key": "harlingen-weslaco-brownsville-mcallen",
+     "name": "Harlingen\u2013Weslaco\u2013Brownsville\u2013McAllen",
+     "geo": "US-TX-636",
+     "dma": 636,
+     "city": "brownsville",
+     "lat": 25.9,
+     "lon": -97.5
+    },
+    {
+     "key": "laredo",
+     "name": "Laredo",
+     "geo": "US-TX-749",
+     "dma": 749,
+     "city": "laredo",
+     "lat": 27.51,
+     "lon": -99.51
+    },
+    {
+     "key": "lubbock",
+     "name": "Lubbock",
+     "geo": "US-TX-651",
+     "dma": 651,
+     "city": "lubbock",
+     "lat": 33.58,
+     "lon": -101.86
+    },
+    {
+     "key": "odessa-midland",
+     "name": "Odessa\u2013Midland",
+     "geo": "US-TX-633",
+     "dma": 633,
+     "city": "midland",
+     "lat": 32.0,
+     "lon": -102.08
+    },
+    {
+     "key": "shreveport",
+     "name": "Shreveport",
+     "geo": "US-LA-612",
+     "dma": 612,
+     "city": "shreveport",
+     "lat": 32.53,
+     "lon": -93.75
+    },
+    {
+     "key": "victoria",
+     "name": "Victoria",
+     "geo": "US-TX-626",
+     "dma": 626,
+     "city": "victoria",
+     "lat": 28.81,
+     "lon": -97.0
+    },
+    {
+     "key": "wichita-falls-lawton",
+     "name": "Wichita Falls\u2013Lawton",
+     "geo": "US-TX-627",
+     "dma": 627,
+     "city": "wichita falls",
+     "lat": 33.91,
+     "lon": -98.49
+    }
+   ],
+   "alabama": [
+    {
+     "key": "mobile-pensacola-ft-walton-beach",
+     "name": "Mobile\u2013Pensacola\u2013Ft. Walton Beach",
+     "geo": "US-AL-686",
+     "dma": 686,
+     "city": "mobile",
+     "lat": 30.69,
+     "lon": -88.04
+    }
+   ],
+   "alaska": [
+    {
+     "key": "fairbanks",
+     "name": "Fairbanks",
+     "geo": "US-AK-745",
+     "dma": 745,
+     "city": "fairbanks",
+     "lat": 64.84,
+     "lon": -147.72
+    }
+   ],
+   "delaware": [
+    {
+     "key": "salisbury",
+     "name": "Salisbury",
+     "geo": "US-MD-576",
+     "dma": 576,
+     "city": "salisbury",
+     "lat": 38.36,
+     "lon": -75.6
+    }
+   ],
+   "illinois": [
+    {
+     "key": "peoria-bloomington",
+     "name": "Peoria\u2013Bloomington",
+     "geo": "US-IL-675",
+     "dma": 675,
+     "city": "peoria",
+     "lat": 40.69,
+     "lon": -89.59
+    }
+   ],
+   "indiana": [
+    {
+     "key": "ft-wayne",
+     "name": "Ft. Wayne",
+     "geo": "US-IN-509",
+     "dma": 509,
+     "city": "fort wayne",
+     "lat": 41.08,
+     "lon": -85.14
+    },
+    {
+     "key": "south-bend-elkhart",
+     "name": "South Bend\u2013Elkhart",
+     "geo": "US-IN-588",
+     "dma": 588,
+     "city": "south bend",
+     "lat": 41.68,
+     "lon": -86.25
+    }
+   ],
+   "iowa": [
+    {
+     "key": "cedar-rapids-waterloo-iowa-city-dubuque",
+     "name": "Cedar Rapids\u2013Waterloo\u2013Iowa City\u2013Dubuque",
+     "geo": "US-IA-637",
+     "dma": 637,
+     "city": "cedar rapids",
+     "lat": 41.98,
+     "lon": -91.67
+    },
+    {
+     "key": "davenport-rock-island-moline",
+     "name": "Davenport\u2013Rock Island\u2013Moline",
+     "geo": "US-IA-682",
+     "dma": 682,
+     "city": "davenport",
+     "lat": 41.52,
+     "lon": -90.58
+    }
+   ],
+   "kansas": [
+    {
+     "key": "wichita-hutchinson",
+     "name": "Wichita\u2013Hutchinson",
+     "geo": "US-KS-678",
+     "dma": 678,
+     "city": "wichita",
+     "lat": 37.69,
+     "lon": -97.34
+    },
+    {
+     "key": "topeka",
+     "name": "Topeka",
+     "geo": "US-KS-605",
+     "dma": 605,
+     "city": "topeka",
+     "lat": 39.05,
+     "lon": -95.68
+    }
+   ],
+   "kentucky": [
+    {
+     "key": "lexington",
+     "name": "Lexington",
+     "geo": "US-KY-541",
+     "dma": 541,
+     "city": "lexington",
+     "lat": 38.04,
+     "lon": -84.5
+    }
+   ],
+   "louisiana": [
+    {
+     "key": "shreveport",
+     "name": "Shreveport",
+     "geo": "US-LA-612",
+     "dma": 612,
+     "city": "shreveport",
+     "lat": 32.53,
+     "lon": -93.75
+    }
+   ],
+   "north-carolina": [
+    {
+     "key": "greensboro-high-point-winston-salem",
+     "name": "Greensboro\u2013High Point\u2013Winston Salem",
+     "geo": "US-NC-518",
+     "dma": 518,
+     "city": "greensboro",
+     "lat": 36.07,
+     "lon": -79.79
+    }
+   ],
+   "north-dakota": [
+    {
+     "key": "minot-bismarck-dickinson-williston",
+     "name": "Minot\u2013Bismarck\u2013Dickinson\u2013Williston",
+     "geo": "US-ND-687",
+     "dma": 687,
+     "city": "bismarck",
+     "lat": 46.81,
+     "lon": -100.78
+    }
+   ],
+   "south-carolina": [
+    {
+     "key": "greenville-spartanburg-asheville-anderson",
+     "name": "Greenville\u2013Spartanburg\u2013Asheville\u2013Anderson",
+     "geo": "US-SC-567",
+     "dma": 567,
+     "city": "greenville",
+     "lat": 34.85,
+     "lon": -82.4
+    }
+   ],
+   "tennessee": [
+    {
+     "key": "memphis",
+     "name": "Memphis",
+     "geo": "US-TN-640",
+     "dma": 640,
+     "city": "memphis",
+     "lat": 35.15,
+     "lon": -90.05
+    }
+   ]
+  }
  }
 }
