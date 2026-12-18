@@ -15,7 +15,11 @@ terms per geo, so each job is ONE Google Trends request and all of a geo's
 terms share a single normalization (top term-day = 100; values never exceed
 100, and no anchor rescaling is needed).
 
-Window: Feb 26 of the year through "today" shifted into that year. Progress is
+Window: the last WINDOW_DAYS days through "today" shifted into that year (never
+before Feb 26). Google Trends answers with daily points only for windows of up
+to 270 days and switches to weekly beyond that, so the window rolls forward
+daily instead of growing. Each area is refetched whole every day because each
+request is scaled to its own busiest day (100). Progress is
 saved after every job (resumable); a stored file with a different timeframe or
 keyword version is wiped and refetched; when only the window moved, each area
 keeps its previous fetch until it is refetched, so throttling leaves it a day
@@ -37,9 +41,12 @@ if MODE == "demand":
     KWV = DEMAND_KWV
 YEAR = int(sys.argv[2]) if len(sys.argv) > 2 else 2026
 
+WINDOW_DAYS = 269   # Google returns daily points up to 270 days (tested 2026-12-18); 271+ comes back weekly
+
 _today = datetime.date.today()
 _end = _today.replace(year=YEAR) if _today.year != YEAR else _today
-TIMEFRAME = f"{YEAR}-02-26 {_end.isoformat()}"
+_start = max(datetime.date(YEAR, 2, 26), _end - datetime.timedelta(days=WINDOW_DAYS - 1))
+TIMEFRAME = f"{_start.isoformat()} {_end.isoformat()}"
 
 _suffix = "" if YEAR == 2026 else f"_{YEAR}"
 _name = {"state": f"trends_data{_suffix}.json",
